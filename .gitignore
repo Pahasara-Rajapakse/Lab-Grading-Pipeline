@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+student_submissions/
+private_data/
+
+final_grades*.csv
+student*.csv

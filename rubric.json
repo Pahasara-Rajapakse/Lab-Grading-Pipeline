@@ -1,0 +1,44 @@
+[
+  {
+    "id": "R1",
+    "category": "Code",
+    "criteria": "Project setup, expo-notifications dependency in package.json, Expo Router Tabs navigation in _layout.tsx (3 screens: index/Reminder, tips/Tips, about/About with active tint color and tabBarIcon), and module-level Notifications.setNotificationHandler configured to show foreground alerts with sound, banner, and list.",
+    "max_marks": 15
+  },
+  {
+    "id": "R2",
+    "category": "Code",
+    "criteria": "Proper React Hooks usage and notification permission handling in index.tsx: top-level useState hooks (isReminding, message, intervalMinutes) and top-level useEffect requesting permissions on mount via Notifications.requestPermissionsAsync() with an Alert fallback when permission is not granted.",
+    "max_marks": 15
+  },
+  {
+    "id": "R3",
+    "category": "Code",
+    "criteria": "Core local notification scheduling and cancellation logic in index.tsx: scheduleReminder cancels existing notifications first via cancelAllScheduledNotificationsAsync(), schedules a repeating TIME_INTERVAL notification (seconds: intervalMinutes * 60, repeats: true) with custom message body and sound, updates state, and shows confirmation Alert; stopReminder cancels all scheduled notifications, resets state, and alerts the user.",
+    "max_marks": 20
+  },
+  {
+    "id": "R4",
+    "category": "Code",
+    "criteria": "Reminder screen UI and input handling in index.tsx: well-structured StyleSheet layout with custom message TextInput, numeric interval TextInput (keyboardType='numeric' with safe parseInt fallback to 1), dynamic Active/Inactive status indicator reflecting isReminding state, and functional Start/Stop Reminder buttons.",
+    "max_marks": 15
+  },
+  {
+    "id": "R5",
+    "category": "Code",
+    "criteria": "Secondary tabs implementation and code cleanliness: tips.tsx renders styled static hydration benefits content, and about.tsx renders app details with the '[Enter Your Name]' placeholder updated to reflect the student's actual name.",
+    "max_marks": 10
+  },
+  {
+    "id": "R_README",
+    "category": "Documentation",
+    "criteria": "README.md replaced the default Expo boilerplate with project-specific documentation explaining the Hydration Reminder app built in the lab (overview, notification/tab features, setup/run instructions, and references or inclusion of Output_Screens screenshots).",
+    "max_marks": 10
+  },
+  {
+    "id": "R_GIT",
+    "category": "Git",
+    "criteria": "Authentic incremental Git commit history over time with clear, meaningful commit messages reflecting staged feature development (navigation setup, notification logic, UI tabs, documentation/screenshots), penalizing 1-2 bulk dump commits or trivial padding commits made minutes apart.",
+    "max_marks": 15
+  }
+]
